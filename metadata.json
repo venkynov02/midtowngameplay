@@ -1,0 +1,6 @@
+{
+  "name": "Midtown Freeplay",
+  "description": "3D open-world New York City sandbox featuring walking, running, cars, motorcycles, gun shop, shopping, interactive tennis, day-night cycle, and dynamic weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
